@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 260" role="img" aria-label="F.R.I.D.A.Y. voice assistant">
+  <rect width="960" height="260" rx="16" fill="#0b1220"/>
+  <g stroke="#38bdf8" stroke-width="6" stroke-linecap="round">
+    <path d="M90 115v30M112 95v70M134 72v116M156 100v60M178 118v24"/>
+  </g>
+  <text x="230" y="135" font-family="Menlo, Consolas, monospace" font-size="64" font-weight="700" fill="#f8fafc">F.R.I.D.A.Y.</text>
+  <text x="232" y="180" font-family="Menlo, Consolas, monospace" font-size="20" fill="#94a3b8">voice assistant for macOS · Python + Swift</text>
+</svg>
