@@ -1,0 +1,15 @@
+# Personal data
+memory.json
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+
+# Swift build output
+voice/swift/listener
+
+# macOS / editors
+.DS_Store
+.vscode/
+.idea/
