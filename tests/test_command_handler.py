@@ -24,7 +24,7 @@ class CommandHandlerTests(unittest.TestCase):
 
     def test_name_is_remembered(self):
         handle_command("my name is alex")
-        self.assertIn("alex", handle_command("what is my name"))
+        self.assertIn("Alex", handle_command("what is my name"))
 
     def test_preference_can_be_saved_and_deleted(self):
         handle_command("my favorite color is blue")

@@ -9,7 +9,20 @@ from memory.memory_manager import (
 )
 
 def handle_command(message):
-    commands = ["hello", "how are you", "what is your name", "help", "exit"]
+    commands = [
+        "hello",
+        "how are you",
+        "what is your name",
+        "my name is <name>",
+        "what is my name",
+        "my favorite <thing> is <value>",
+        "what is my favorite <thing>",
+        "delete my favorite <thing>",
+        "show preferences",
+        "show history",
+        "help",
+        "exit",
+    ]
     message = message.lower().strip()
     if message == "hello":
         return "FRIDAY: Hello! How can I assist you?"
@@ -22,7 +35,7 @@ def handle_command(message):
     elif message == "what is my name":
         return get_name()
     elif message.startswith("my name is "):
-        name = message[11:]
+        name = message[11:].title()
         return save_name(name)
     elif message.startswith("my favorite ") and " is " in message:
         parts = message.split(" is ", 1)
